@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sharif UL Bari — Professional video editor specializing in corporate videos, social media reels, and cinematic brand films. Boost your sales with high-impact video content.">
+<title>Sharif UL Bari — Video Editor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="preloader-content">
+    <h1 class="preloader-text">Welcome Partner</h1>
+    <div class="preloader-line"></div>
+  </div>
+</div>
+
+<!-- Floating ambient blobs -->
+<div class="floating-blob blob-1"></div>
+<div class="floating-blob blob-2"></div>
+<div class="floating-blob blob-3"></div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="logo">&#9658; <span>sharifulbari.co</span></div>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Book a Call</a>
+</nav>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero animate-on-scroll" id="hero">
+  <div class="hero-grid" id="heroGrid"></div>
+  <div class="hero-bg-word">FILMMAKER</div>
+
+  <div class="hero-inner">
+    <div class="hero-text">
+      <h1 class="reveal-up" style="--delay: 0">Editing Videos that<br><span class="accent">Boost Sales</span></h1>
+      <p class="reveal-up" style="--delay: 2">From corporate brand films to dynamic social media reels — transforming raw ideas into high-impact videos that drive engagement, build trust, and boost revenue.</p>
+      <div class="hero-buttons reveal-fade" style="--delay: 4">
+        <button class="btn-primary" onclick="window.location.href='#contact'">Get in Touch</button>
+        <button class="btn-primary" style="background-color: #25D366; box-shadow: 0 4px 20px rgba(37,211,102,0.2);" onclick="window.open('https://wa.me/8801927251904', '_blank')">WhatsApp</button>
+        <button class="btn-secondary" onclick="window.location.href='#work'">Explore Work</button>
+      </div>
+    </div>
+    <div class="hero-image reveal-scale" style="--delay: 3">
+      <img src="photo.png" alt="Sharif UL Bari" class="parallax-image">
+      <div class="badge badge-1 reveal-up" style="--delay: 6"><div class="badge-icon badge-pr">Pr</div> Premiere Pro</div>
+      <div class="badge badge-2 reveal-up" style="--delay: 8"><div class="badge-icon badge-ae">Ae</div> After Effects</div>
+      <div class="badge badge-3 reveal-up" style="--delay: 10"><div class="badge-icon badge-cap">&#9986;</div> CapCut</div>
+      <div class="badge badge-4 reveal-up" style="--delay: 12"><div class="badge-icon badge-dr">Dr</div> DaVinci</div>
+      <div class="badge badge-5 reveal-up" style="--delay: 14"><div class="badge-icon badge-au">Au</div> Audition</div>
+      <div class="badge badge-6 reveal-up" style="--delay: 16"><div class="badge-icon badge-ps">Ps</div> Photoshop</div>
+    </div>
+  </div>
+
+  <div class="scroll-arrow reveal-fade" style="--delay: 12">
+    SCROLL
+    <span>&#8595;</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     FILM STRIP TICKER
+     ============================================================ -->
+<div class="ticker-strip">
+  <div class="ticker-track" id="tickerTrack">
+    <span>CORPORATE VIDEOS &middot;</span>
+    <span>SOCIAL REELS &middot;</span>
+    <span>BRAND FILMS &middot;</span>
+    <span>MOTION GRAPHICS &middot;</span>
+    <span>YOUTUBE CONTENT &middot;</span>
+    <span>COLOR GRADING &middot;</span>
+    <span>SOUND DESIGN &middot;</span>
+    <span>CORPORATE VIDEOS &middot;</span>
+    <span>SOCIAL REELS &middot;</span>
+    <span>BRAND FILMS &middot;</span>
+    <span>MOTION GRAPHICS &middot;</span>
+    <span>YOUTUBE CONTENT &middot;</span>
+    <span>COLOR GRADING &middot;</span>
+    <span>SOUND DESIGN &middot;</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     STATS BAR
+     ============================================================ -->
+<div class="stats-bar animate-on-scroll" id="statsBar">
+  <div class="stats-grid">
+    <div class="stat-item reveal-up" style="--delay: 0">
+      <div class="stat-number" data-target="120">0</div>
+      <div class="stat-label">Videos Delivered</div>
+    </div>
+    <div class="stat-item reveal-up" style="--delay: 1">
+      <div class="stat-number" data-target="50">0</div>
+      <div class="stat-label">Happy Clients</div>
+    </div>
+    <div class="stat-item reveal-up" style="--delay: 2">
+      <div class="stat-number" data-target="3" data-suffix="+">0</div>
+      <div class="stat-label">Years Experience</div>
+    </div>
+    <div class="stat-item reveal-up" style="--delay: 3">
+      <div class="stat-number" data-target="4.9" data-decimal="true" data-suffix="&#9733;">0</div>
+      <div class="stat-label">Average Rating</div>
+    </div>
+  </div>
+</div>
+
+<!-- Ink divider -->
+<div class="ink-divider animate-on-scroll" style="max-width: 1200px; margin: 0 auto;"></div>
+
+<!-- ============================================================
+     SERVICES
+     ============================================================ -->
+<section id="services" class="services-section animate-on-scroll">
+  <div class="section-label reveal-fade" style="--delay: 0">What I Do</div>
+  <div class="section-title reveal-up" style="--delay: 1">Bringing Stories to Life<br>with <span class="accent">Cinematic Edits</span></div>
+  <p class="section-sub reveal-up" style="--delay: 2">High-quality video editing services tailored to your brand's goals and audience.</p>
+  <div class="services-grid">
+    <div class="service-card reveal-up" style="--delay: 3">
+      <div class="service-number">01</div>
+      <h3>Corporate Videos</h3>
+      <p>Professional videos that communicate your brand message clearly and effectively to your audience.</p>
+    </div>
+    <div class="service-card reveal-up" style="--delay: 4">
+      <div class="service-number">02</div>
+      <h3>Social Media Reels</h3>
+      <p>Scroll-stopping short-form content optimized for Instagram, TikTok, and YouTube Shorts.</p>
+    </div>
+    <div class="service-card reveal-up" style="--delay: 5">
+      <div class="service-number">03</div>
+      <h3>Motion Graphics</h3>
+      <p>Eye-catching animations and motion design that add polish and professionalism to any project.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Ink divider -->
+<div class="ink-divider animate-on-scroll" style="max-width: 1200px; margin: 0 auto;"></div>
+
+<!-- ============================================================
+     PRICING
+     ============================================================ -->
+<section id="pricing" class="pricing-section animate-on-scroll">
+  <div class="section-label reveal-fade" style="--delay: 0">Investment</div>
+  <div class="section-title reveal-up" style="--delay: 1">Simple <span class="accent">Pricing</span></div>
+  <p class="section-sub reveal-up" style="--delay: 2">Transparent packages designed to scale with your content needs.</p>
+  
+  <div class="pricing-grid">
+    <div class="pricing-card reveal-up" style="--delay: 3">
+      <h3>Starter Content</h3>
+      <div class="pricing-price">10,000tk<span>/mo</span></div>
+      <ul class="pricing-features">
+        <li>4 Short-form Videos</li>
+        <li>Basic Color Grading</li>
+        <li>Royalty-free Music</li>
+        <li>1 Revision per video</li>
+      </ul>
+      <button class="btn-secondary" style="width:100%; margin-top:1rem;">Choose Starter</button>
+    </div>
+    
+    <div class="pricing-card recommended reveal-scale" style="--delay: 4">
+      <div class="recommended-badge">Most Popular</div>
+      <h3>Pro Creator</h3>
+      <div class="pricing-price">25,000tk<span>/mo</span></div>
+      <ul class="pricing-features">
+        <li>12 Short-form Videos</li>
+        <li>Advanced Motion Graphics</li>
+        <li>Cinematic Color Grading</li>
+        <li>Priority Delivery within 48h</li>
+        <li>Unlimited Revisions</li>
+      </ul>
+      <button class="btn-primary" style="width:100%; margin-top:1rem;">Get Started Now</button>
+    </div>
+    
+    <div class="pricing-card reveal-up" style="--delay: 5">
+      <h3>Custom Brand</h3>
+      <div class="pricing-price">Let's Talk</div>
+      <ul class="pricing-features">
+        <li>Long-form YouTube Editing</li>
+        <li>Documentary &amp; Corporate</li>
+        <li>Full Campaign Assets</li>
+        <li>Dedicated Slack Channel</li>
+      </ul>
+      <button class="btn-secondary" style="width:100%; margin-top:1rem;">Contact Sales</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WORK / PORTFOLIO
+     ============================================================ -->
+<section id="work" class="work-section animate-on-scroll">
+  <div class="section-label reveal-fade" style="--delay: 0">Portfolio</div>
+  <div class="section-title reveal-up" style="--delay: 1">Selected <span class="accent">Work</span></div>
+  <p class="section-sub reveal-up" style="--delay: 2">A collection of projects that showcase my editing style and versatility.</p>
+  <div class="work-grid">
+    <div class="work-card reveal-up" style="--delay: 3" onclick="window.open('https://www.facebook.com/reel/1161481555927210', '_blank')">
+      <div class="work-thumb">
+        <img src="1.png" alt="United English Language Club Promo Thumbnail">
+        <div class="play-btn"><span>&#9654;</span></div>
+      </div>
+      <div class="work-info">
+        <h3>United Club Promo Video</h3>
+        <p>Dynamic event promotion and high-energy editing</p>
+        <span class="work-tag">Promo</span>
+      </div>
+    </div>
+    <div class="work-card reveal-up" style="--delay: 4" onclick="window.open('https://www.facebook.com/reel/1605727990710107', '_blank')">
+      <div class="work-thumb">
+        <img src="2.png" alt="Cinematic Nature Edit Thumbnail">
+        <div class="play-btn"><span>&#9654;</span></div>
+      </div>
+      <div class="work-info">
+        <h3>A Little While Longer</h3>
+        <p>Cinematic nature escapism with elegant typography</p>
+        <span class="work-tag">Cinematic</span>
+      </div>
+    </div>
+    <div class="work-card reveal-up" style="--delay: 5" onclick="window.open('https://www.facebook.com/reel/3271763086308006', '_blank')">
+      <div class="work-thumb">
+        <img src="3.png" alt="Visual Poetry Edit Thumbnail">
+        <div class="play-btn"><span>&#9654;</span></div>
+      </div>
+      <div class="work-info">
+        <h3>A Tear and A Smile</h3>
+        <p>Moody visual poetry edit of Kahlil Gibran's works</p>
+        <span class="work-tag">Storytelling</span>
+      </div>
+    </div>
+    <div class="work-card reveal-up" style="--delay: 6" onclick="window.open('https://www.facebook.com/share/v/1BnFC9LzWJ/', '_blank')">
+      <div class="work-thumb">
+        <img src="4.png" alt="Documentary Intro Thumbnail">
+        <div class="play-btn"><span>&#9654;</span></div>
+      </div>
+      <div class="work-info">
+        <h3>The River of the Way</h3>
+        <p>Calm documentary-style B-roll edit with elegant titles</p>
+        <span class="work-tag">Documentary</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ink divider -->
+<div class="ink-divider animate-on-scroll" style="max-width: 1200px; margin: 0 auto;"></div>
+
+<!-- ============================================================
+     TESTIMONIALS
+     ============================================================ -->
+<section id="testimonials" class="testimonial-section animate-on-scroll">
+  <div class="section-label reveal-fade" style="--delay: 0">Testimonials</div>
+  <div class="section-title reveal-up" style="--delay: 1">What Clients <span class="accent">Say</span></div>
+  <p class="section-sub reveal-up" style="--delay: 2">Trusted by creators, founders, and brands worldwide.</p>
+  
+  <div class="testimonial-grid">
+    <div class="testimonial-card reveal-up" style="--delay: 3">
+      <div class="quote-mark">"</div>
+      <p>Sharif's creativity transformed our ideas into stunning videos that boosted engagement and significantly increased sales. Incredibly responsive and professional.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">RR</div>
+        <div class="testimonial-name">
+          <strong>Rafayet Rakib</strong>
+          <span>Founder, Digital Dropouts</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal-up" style="--delay: 4">
+      <div class="quote-mark">"</div>
+      <p>The pacing and color grading in our campaign video was exactly what we envisioned. Clients loved it.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">AH</div>
+        <div class="testimonial-name">
+          <strong>Arfan Hossain</strong>
+          <span>Brand Strategist</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal-up" style="--delay: 5">
+      <div class="quote-mark">"</div>
+      <p>Incredibly professional. Delivered ahead of deadline and the final cut exceeded expectations.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">NJ</div>
+        <div class="testimonial-name">
+          <strong>Nusrat Jahan</strong>
+          <span>CEO, StyleBD</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal-up" style="--delay: 6">
+      <div class="quote-mark">"</div>
+      <p>Transformed raw footage into something cinematic. My audience engagement doubled after the rebrand.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">TA</div>
+        <div class="testimonial-name">
+          <strong>Tanvir Ahmed</strong>
+          <span>Podcast Host</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal-up" style="--delay: 7">
+      <div class="quote-mark">"</div>
+      <p>Our product videos now look like they were made by a Hollywood team. Sales went up 40% in a month.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">MH</div>
+        <div class="testimonial-name">
+          <strong>Mehedi Hasan</strong>
+          <span>E-commerce Founder</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT / HIRE ME
+     ============================================================ -->
+<section id="contact" class="cta-section animate-on-scroll">
+  <div class="cta-box">
+    <h2 class="reveal-up" style="--delay: 0">Ready to <span class="accent">Boost</span> Your Brand?</h2>
+    <p class="reveal-up" style="--delay: 1">Let's create something amazing together. Fill out the form and let's discuss your next project.</p>
+    
+    <form id="contactForm" class="contact-form">
+      <div class="input-group reveal-up" style="--delay: 2">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="John Doe" required>
+      </div>
+      <div class="input-group reveal-up" style="--delay: 3">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="john@company.com" required>
+      </div>
+      <div class="input-group full-width reveal-up" style="--delay: 4">
+        <label for="service">Interested In</label>
+        <select id="service" required>
+          <option value="" disabled selected>Select a service...</option>
+          <option value="shortform">Social Media Reels (Short-form)</option>
+          <option value="corporate">Corporate / Brand Video</option>
+          <option value="youtube">YouTube Long-form</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div class="input-group full-width reveal-up" style="--delay: 5">
+        <label for="message">Project Details</label>
+        <textarea id="message" placeholder="Tell me about your project goals..." required></textarea>
+      </div>
+      
+      <div class="form-footer reveal-up" style="--delay: 6">
+        <div class="progress-container">
+          <div class="progress-bar"></div>
+        </div>
+        <button type="submit" class="submit-btn" id="submitBtn">Send Inquiry</button>
+      </div>
+    </form>
+    
+    <div class="form-success" id="formSuccess">
+      <h3>Message Sent!</h3>
+      <p>Thanks for reaching out. I'll get back to you within 24 hours.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo">&#9658; <span>sharifulbari.co</span></div>
+      <p>Professional video editing for brands, creators, and founders who demand cinematic quality and measurable results.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#work">Portfolio</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-social">
+      <h4>Connect</h4>
+      <div class="social-icons">
+        <a href="#" aria-label="YouTube" title="YouTube">YT</a>
+        <a href="https://www.instagram.com/sharif_ul_bari/" target="_blank" aria-label="Instagram" title="Instagram">IG</a>
+        <a href="https://www.facebook.com/ub.sharif" target="_blank" aria-label="Facebook" title="Facebook">FB</a> 
+        <a href="#" aria-label="LinkedIn" title="LinkedIn">In</a>
+      </div>
+      <button class="footer-cta-btn" onclick="window.open('https://wa.me/8801927251904', '_blank')">WhatsApp Me</button>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 sharifulbari.co — Crafted with precision. <a href="#contact">Get in touch</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
